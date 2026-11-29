@@ -447,21 +447,21 @@
    ]
   },
   {
-   "slug": "coolah",
+   "slug": "weetaliba",
    "object": "uranus",
-   "name": "Coolah",
-   "home_label": "Coolah",
-   "label": "Coolah",
-   "note": "",
-   "maps": "Coolah NSW",
-   "lat": -31.8230012,
-   "lon": 149.7205444,
+   "name": "Weetaliba",
+   "home_label": "Weetaliba",
+   "label": "Weetaliba, Warrumbungle Way",
+   "note": "On the Warrumbungle Way, halfway between Coolah and Binnaway.",
+   "maps": "Weetaliba NSW",
+   "lat": -31.643,
+   "lon": 149.583,
    "status": "existing",
    "leg": "east",
-   "km": 114,
-   "au": 28.8,
+   "km": 87,
+   "au": 22.1,
    "shows": "Uranus",
-   "eclipse_text": "Total 2m08s",
+   "eclipse_text": "Total 1m41s",
    "page": null,
    "photo": null,
    "live_links": [
@@ -469,7 +469,8 @@
      "uranus-coolah",
      "Open the Uranus card in the app"
     ]
-   ]
+   ],
+   "photo_live": "objects/photos/uranus-coolah.svg"
   },
   {
    "slug": "dunedoo",

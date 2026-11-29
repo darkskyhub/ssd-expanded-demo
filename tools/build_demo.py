@@ -245,7 +245,7 @@ function setLeg(leg){cur=leg;[].forEach.call(document.querySelectorAll('.chip'),
  if(leg==='all'){reset()}else{var b=bbox(leg),pad=40;var w=b[2]-b[0]+2*pad,h=b[3]-b[1]+2*pad;var f=Math.max(w,h*FULL.w/FULL.h);vb.w=f;vb.h=f*FULL.h/FULL.w;vb.x=(b[0]+b[2])/2-vb.w/2;vb.y=(b[1]+b[3])/2-vb.h/2;clamp();setvb()}
  if(history.replaceState)history.replaceState(null,'',leg==='all'?location.pathname:'#leg-'+leg)}
 [].forEach.call(document.querySelectorAll('.chip'),function(c){c.addEventListener('click',function(){setLeg(c.dataset.leg)})});
-var h=location.hash.slice(1);
+var h=location.hash.slice(1);if(h==='coolah')h='weetaliba';
 window.addEventListener('resize',setvb);setvb();show('sun-siding-spring',false);setLeg('all');
 if(h.indexOf('leg-')===0){setLeg(h.slice(4))}else if(h&&document.getElementById(h)){setTimeout(function(){openCard(h)},50)}
 })();
