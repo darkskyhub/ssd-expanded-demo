@@ -1,0 +1,1521 @@
+{
+ "version": 1,
+ "scale": "1:38,000,000",
+ "notes": "Proposed, demonstration only. Add a board by adding an entry to boards, with a leg, km and AU. Add a photo by dropping photos/<slug>.jpg. Rebuild with build_demo.py.",
+ "legs": [
+  {
+   "id": "east",
+   "name": "East",
+   "description": "Mudgee road to Western Sydney Airport"
+  },
+  {
+   "id": "south",
+   "name": "South",
+   "description": "Dubbo, Parkes, West Wyalong"
+  },
+  {
+   "id": "north",
+   "name": "North",
+   "description": "Narrabri, Moree, Goondiwindi"
+  },
+  {
+   "id": "west",
+   "name": "West",
+   "description": "Bugaldie to Bourke, Lightning Ridge spur"
+  },
+  {
+   "id": "farwest",
+   "name": "Far West",
+   "description": "Nyngan, Cobar, Wilcannia"
+  },
+  {
+   "id": "newengland",
+   "name": "New England",
+   "description": "Oxley to Armidale, Port Macquarie spur"
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter",
+   "description": "Merriwa to Newcastle Airport"
+  }
+ ],
+ "objects": {
+  "saturn": {
+   "title": "Saturn",
+   "short": "Saturn"
+  },
+  "uranus": {
+   "title": "Uranus",
+   "short": "Uranus"
+  },
+  "neptune": {
+   "title": "Neptune",
+   "short": "Neptune"
+  },
+  "pluto": {
+   "title": "Pluto",
+   "short": "Pluto"
+  },
+  "kuiper": {
+   "title": "The Kuiper Belt",
+   "kind": "Region of icy bodies",
+   "au": "30 to 50 AU",
+   "lead": "A wide ring of icy worlds beyond Neptune. Pluto, Makemake and Haumea live here, and many comets begin here.",
+   "what": [
+    "The Kuiper Belt is a ring of icy bodies left over from the birth of the planets. Its main part lies between about 30 and 50 AU from the Sun. Pluto is its best known member.",
+    "New Horizons flew through the belt after Pluto and visited the small object Arrokoth on 1 January 2019, the most distant world explored up close."
+   ],
+   "short": "The Kuiper Belt"
+  },
+  "nh-region": {
+   "title": "The outer Kuiper Belt, New Horizons region",
+   "kind": "Region of icy bodies",
+   "au": "50 to 70 AU",
+   "lead": "Here the Kuiper Belt thins out. New Horizons is travelling through this region today.",
+   "what": [
+    "Beyond about 50 AU the number of known icy bodies drops away. Some of the most distant ones follow long, tilted orbits.",
+    "New Horizons was 66.2 AU from the Sun on 28 November 2026 (NASA/JPL Horizons), moving outward at about 3 AU a year."
+   ],
+   "short": "The outer Kuiper Belt, New Horizons region"
+  },
+  "makemake": {
+   "title": "Beyond Makemake, towards New Horizons",
+   "kind": "Dwarf planet and spacecraft",
+   "au": "About 63 AU",
+   "lead": "Makemake is a dwarf planet near 45 to 53 AU. This board stands beyond it, on the way to where New Horizons is today.",
+   "what": [
+    "Makemake is about 1,400 km across, a reddish world of frozen methane. It was found in 2005 and named in 2009.",
+    "At 62.8 AU this board is a few AU short of New Horizons, which is at 66.2 AU on the Drive in late 2026."
+   ],
+   "short": "Beyond Makemake, towards New Horizons"
+  },
+  "sedna": {
+   "title": "Sedna",
+   "kind": "Distant dwarf planet candidate",
+   "au": "About 76 AU at closest approach",
+   "lead": "Sedna is a small, very distant world on a 11,400 year orbit. It comes closest to the Sun, about 76 AU, in 2076.",
+   "what": [
+    "Sedna is about 1,000 km across and was found on 14 November 2003 by Mike Brown, Chad Trujillo and David Rabinowitz using the Palomar Observatory.",
+    "Its orbit takes about 11,400 years and carries it out to roughly 900 AU. Its closest approach is the point this board marks on the Drive."
+   ],
+   "short": "Sedna"
+  },
+  "scattered": {
+   "title": "The scattered disc",
+   "kind": "Region of icy bodies",
+   "au": "30 to over 100 AU",
+   "lead": "Icy bodies on long, tilted orbits, thrown outward by Neptune long ago. Eris, about the size of Pluto, is the largest known.",
+   "what": [
+    "The scattered disc lies beyond and overlaps the Kuiper Belt. Its members follow stretched, tilted paths that swing far from the Sun.",
+    "Eris, found in 2005, is about 2,330 km across and sits in this region. Its discovery led to the 2006 decision that created the class of dwarf planets."
+   ],
+   "short": "The scattered disc"
+  },
+  "approach": {
+   "title": "Approach to the termination shock",
+   "kind": "Outer heliosphere",
+   "au": "About 82 AU",
+   "lead": "Still inside the supersonic solar wind. The termination shock comes into reach a few kilometres further on.",
+   "what": [
+    "The solar wind is still moving faster than sound in the surrounding plasma here, about 80 AU out. Voyager 2 crossed the termination shock at about 84 AU.",
+    "The next boards on this leg mark the shock itself."
+   ],
+   "short": "Approach to the termination shock"
+  },
+  "heliosheath": {
+   "title": "The heliosheath",
+   "kind": "Outer heliosphere",
+   "au": "About 85 to 120 AU",
+   "lead": "The turbulent region between the termination shock and the heliopause, where the slowed solar wind piles up.",
+   "what": [
+    "After the shock the solar wind is slower, hotter and more tightly packed. This layer, the heliosheath, is where the solar wind is compressed and heated.",
+    "Voyager 1 took from December 2004 to August 2012 to cross it. Voyager 2 took from August 2007 to November 2018."
+   ],
+   "short": "The heliosheath"
+  },
+  "termination-shock": {
+   "title": "The Termination Shock",
+   "short": "Termination shock",
+   "page": "termination-shock",
+   "hero": "tshock",
+   "kicker": "Where the solar wind slows",
+   "kind": "Boundary inside the heliosphere",
+   "au": "84 to 94 AU where the Voyagers crossed",
+   "diameter": "Not a fixed shell, it moves with the Sun",
+   "orbit": "Not applicable",
+   "moons": "Crossed by Voyager 1 and Voyager 2",
+   "model": "Not applicable",
+   "drive": "330 to 370 km from the Sun",
+   "found": "First crossed in December 2004",
+   "lead": "The Sun sends out a wind of charged particles that travels at about 400 km/s. Far out it meets the thin gas between the stars and slows abruptly. That boundary is the termination shock.",
+   "what": [
+    "The solar wind starts out supersonic. Far from the Sun it meets the interstellar medium pushing back, and it slows down from supersonic to subsonic speed. The place where that happens is the termination shock.",
+    "It is not a fixed shell. It moves in and out with the Sun’s activity and sits closer in some directions than others. Voyager 1 crossed it at about 94 AU in December 2004 and Voyager 2 crossed it at about 84 AU in August 2007."
+   ],
+   "missions": [
+    [
+     "Voyager 1",
+     "Launched 5 September 1977 on a Titan IIIE-Centaur from Cape Canaveral, Florida. Crossed the termination shock in December 2004 at about 94 AU."
+    ],
+    [
+     "Voyager 2",
+     "Launched 20 August 1977 on a Titan IIIE-Centaur. Crossed the termination shock on 30 August 2007 at about 84 AU, about 10 AU closer in than Voyager 1, which showed that the heliosphere is not a perfect sphere."
+    ],
+    [
+     "IBEX, the Interstellar Boundary Explorer",
+     "Launched 19 October 2008 on a Pegasus XL rocket. It orbits Earth and maps the edge of the heliosphere by detecting particles that travel back from the boundary."
+    ]
+   ],
+   "feat": "Voyager 1 and 2",
+   "feat_rocket": "Titan IIIE-Centaur",
+   "craft_k": "voyager-probe",
+   "rocket_k": "voyager-rocket",
+   "history": [
+    [
+     "1958",
+     "Eugene Parker predicts that the Sun blows a steady wind of charged particles."
+    ],
+    [
+     "1962",
+     "Mariner 2 measures the solar wind directly on its way to Venus."
+    ],
+    [
+     "1977",
+     "Voyager 1 and 2 are launched."
+    ],
+    [
+     "December 2004",
+     "Voyager 1 crosses the termination shock at about 94 AU."
+    ],
+    [
+     "30 August 2007",
+     "Voyager 2 crosses the shock at about 84 AU."
+    ],
+    [
+     "19 October 2008",
+     "IBEX launches to map the boundary."
+    ]
+   ],
+   "matters": [
+    "The Sun’s wind builds a bubble, the heliosphere, that shields the planets from much of the galactic cosmic radiation. The termination shock is the first clear edge of that bubble, so it tells scientists how well the shield works.",
+    "Its size and shape also matter for future long flights. Spacecraft that leave the planets will cross the same boundaries the Voyagers did."
+   ],
+   "scale": "The Voyager 2 crossing at 84 AU would be about 331 km out on the Drive, close to Armidale at 333 km. Jerrys Plains at 351 km is about 89 AU, between the two Voyager crossings. The Voyager 1 crossing at 94 AU would be 370 km out.",
+   "real": "About 12.6 to 14 billion km from the Sun. A radio signal takes more than 11 hours to make the one way trip.",
+   "boards_note": "Proposed boards in this zone: Armidale (333 km), Jerrys Plains (351 km), Lithgow, Forbes, Lightning Ridge and Goondiwindi.",
+   "flagship": [
+    "armidale",
+    "jerrys-plains"
+   ]
+  },
+  "heliopause": {
+   "title": "The Heliopause",
+   "short": "Heliopause",
+   "page": "heliopause",
+   "hero": "heliopause",
+   "kicker": "The edge of the Sun’s bubble",
+   "kind": "Outer boundary of the heliosphere",
+   "au": "119 to 122 AU where the Voyagers crossed",
+   "diameter": "Not a fixed shell, it moves with the Sun",
+   "orbit": "Not applicable",
+   "moons": "Crossed by Voyager 1 and Voyager 2",
+   "model": "Not applicable",
+   "drive": "468 to 480 km from the Sun",
+   "found": "First crossed in August 2012",
+   "lead": "The heliopause is where the Sun’s wind gives way to the gas of interstellar space. Inside is the Sun’s region. Outside, the gas belongs to the galaxy.",
+   "what": [
+    "The heliopause is the outer edge of the heliosphere, the bubble blown by the solar wind. Outside it the plasma comes from other stars. Voyager 1 found that the plasma outside is about forty times denser than the plasma inside.",
+    "It is a boundary the Voyagers have each crossed once. Voyager 1 crossed it on 25 August 2012 at about 121 AU, and Voyager 2 on 5 November 2018 at about 119 AU."
+   ],
+   "missions": [
+    [
+     "Voyager 1",
+     "Launched 5 September 1977 on a Titan IIIE-Centaur. Crossed the heliopause on 25 August 2012. NASA announced the crossing on 12 September 2013."
+    ],
+    [
+     "Voyager 2",
+     "Launched 20 August 1977 on a Titan IIIE-Centaur. Crossed the heliopause on 5 November 2018 and was the second spacecraft in interstellar space."
+    ],
+    [
+     "IMAP, the Interstellar Mapping and Acceleration Probe",
+     "Launched 24 September 2025 on a Falcon 9. It studies the heliosphere’s boundary from near Earth, and maps how particles are made and accelerated there."
+    ]
+   ],
+   "feat": "Voyager 1 and 2",
+   "feat_rocket": "Titan IIIE-Centaur",
+   "craft_k": "voyager-probe",
+   "rocket_k": "voyager-rocket",
+   "history": [
+    [
+     "1950s",
+     "Scientists first describe the heliosphere as a bubble in the interstellar gas."
+    ],
+    [
+     "1977",
+     "Voyager 1 and 2 are launched."
+    ],
+    [
+     "25 August 2012",
+     "Voyager 1 crosses the heliopause at about 121 AU."
+    ],
+    [
+     "12 September 2013",
+     "NASA announces that Voyager 1 is in interstellar space."
+    ],
+    [
+     "5 November 2018",
+     "Voyager 2 crosses the heliopause at about 119 AU."
+    ],
+    [
+     "24 September 2025",
+     "IMAP launches to study the boundary."
+    ]
+   ],
+   "matters": [
+    "The heliopause is the point where the Sun’s reach ends and interstellar space begins, so it is the line that defines how far the solar system extends in the sense of the Sun’s own influence.",
+    "It is also the place where the Voyagers began measuring the space between the stars for the first time."
+   ],
+   "scale": "The Voyager crossings at 119 to 122 AU sit between 468 and 480 km on the Drive. Port Macquarie Observatory at 495 km, 125.7 AU, is a short way past the boundary, in interstellar space.",
+   "real": "About 17.8 to 18.3 billion km from the Sun. A radio signal takes about 16.5 hours to make the one way trip.",
+   "boards_note": "Proposed boards in this zone: Port Macquarie Observatory (495 km), Western Sydney Airport, Bourke and Newcastle Airport.",
+   "flagship": [
+    "port-macquarie-observatory"
+   ]
+  },
+  "interstellar-space": {
+   "title": "Interstellar Space, near Voyager 1",
+   "short": "Interstellar space",
+   "page": "interstellar-space",
+   "hero": "interstellar",
+   "kicker": "The farthest object made by people",
+   "kind": "Region between the stars, and a spacecraft",
+   "au": "Voyager 1 was 172.5 AU out on 28 November 2026",
+   "diameter": "Voyager 1 is about 3.7 m across its dish",
+   "orbit": "Leaving the solar system, no orbit",
+   "moons": "Voyager 2 is 144.6 AU out",
+   "model": "Not applicable",
+   "drive": "653 km at Wilcannia, 679 km for Voyager 1",
+   "found": "Entered in August 2012",
+   "lead": "Voyager 1 has been in interstellar space since 25 August 2012. On the Drive it would stand about 26 km beyond Wilcannia, and it is still moving out.",
+   "what": [
+    "Interstellar space is the region between the stars, outside the Sun’s bubble. Voyager 1 entered it in 2012 and is now about 172.5 AU from the Sun, roughly 25.8 billion km. A radio signal takes about 24 hours to reach it, so a command sent today is heard tomorrow.",
+    "It travels at about 17 km/s, which is about 3.6 AU a year, and it still works. It carries a Golden Record of sounds and images of Earth. In about 40,000 years it will pass within 1.6 light years of the star Gliese 445."
+   ],
+   "missions": [
+    [
+     "Voyager 1",
+     "Launched 5 September 1977 on a Titan IIIE-Centaur from Cape Canaveral. Flew past Jupiter on 5 March 1979 and Saturn on 12 November 1980. On 14 February 1990 it took the Pale Blue Dot picture of Earth. Entered interstellar space on 25 August 2012."
+    ],
+    [
+     "Voyager 2",
+     "Launched 20 August 1977. The only spacecraft to visit Uranus (1986) and Neptune (1989). Entered interstellar space on 5 November 2018 and is about 144.6 AU from the Sun."
+    ]
+   ],
+   "feat": "Voyager 1",
+   "feat_rocket": "Titan IIIE-Centaur",
+   "craft_k": "interstellar",
+   "rocket_k": "voyager-rocket",
+   "history": [
+    [
+     "5 September 1977",
+     "Voyager 1 launches."
+    ],
+    [
+     "5 March 1979",
+     "Voyager 1 flies past Jupiter."
+    ],
+    [
+     "12 November 1980",
+     "Voyager 1 flies past Saturn."
+    ],
+    [
+     "14 February 1990",
+     "Voyager 1 takes the Pale Blue Dot picture of Earth."
+    ],
+    [
+     "December 2004",
+     "Voyager 1 crosses the termination shock."
+    ],
+    [
+     "25 August 2012",
+     "Voyager 1 enters interstellar space."
+    ],
+    [
+     "2026",
+     "Voyager 1 approaches a distance of one light day from the Sun."
+    ]
+   ],
+   "matters": [
+    "Voyager 1 is the most distant object people have made, and it is sending back the first direct measurements of the space between the stars. Everything it reports from here is new.",
+    "It shows that a spacecraft built in the 1970s, with less computing power than a modern phone, can keep working across half a century of travel."
+   ],
+   "scale": "Wilcannia is 653 km from the Sun, 165.9 AU on the Drive. Voyager 1’s real distance of 172.5 AU is 679 km on the Drive, about 26 km further down the road. At 3.6 AU a year it moves about 14 km a year on the Drive.",
+   "real": "About 25.8 billion km from the Sun on 28 November 2026 (NASA/JPL Horizons), with a one way light time of about 23.9 hours.",
+   "boards_note": "Proposed board: Wilcannia (653 km).",
+   "flagship": [
+    "wilcannia"
+   ]
+  },
+  "new-horizons": {
+   "title": "New Horizons, at Nyngan",
+   "short": "New Horizons at Nyngan",
+   "page": "new-horizons",
+   "hero": "pluto-hero",
+   "hero_local": "pluto-hero.svg",
+   "kicker": "The spacecraft that is out there now",
+   "kind": "Spacecraft, at the edge of the Kuiper Belt",
+   "au": "66.2 AU on 28 November 2026",
+   "diameter": "About 2.1 m across its dish",
+   "orbit": "Leaving the solar system, no orbit",
+   "moons": "Flew by Pluto and five moons in 2015",
+   "model": "Not applicable",
+   "drive": "260 km at Nyngan, 66.1 AU",
+   "found": "Launched 19 January 2006",
+   "lead": "New Horizons flew past Pluto in 2015 and is now in the outer Kuiper Belt, about 66 AU from the Sun. Nyngan is at 66.1 AU on the Drive, the same distance.",
+   "what": [
+    "New Horizons left Earth faster than any spacecraft before it. It flew past Pluto on 14 July 2015 and visited the Kuiper Belt object Arrokoth on 1 January 2019. It is still working and is now studying the solar wind and the dust of the outer solar system.",
+    "On 22 July 2028 visitors at Nyngan will stand under a total eclipse of the real Sun, 66 AU from the model’s Sun, at the distance New Horizons has reached today."
+   ],
+   "missions": [
+    [
+     "New Horizons",
+     "Launched 19 January 2006 on an Atlas V 551 from Cape Canaveral, Florida. Jupiter gravity assist on 28 February 2007. Pluto flyby on 14 July 2015. Arrokoth flyby on 1 January 2019."
+    ]
+   ],
+   "feat": "New Horizons",
+   "feat_rocket": "Atlas V 551",
+   "craft_k": "newhorizons-craft",
+   "rocket_k": "newhorizons-rocket",
+   "history": [
+    [
+     "19 January 2006",
+     "New Horizons launches."
+    ],
+    [
+     "28 February 2007",
+     "It uses Jupiter’s gravity to speed up."
+    ],
+    [
+     "14 July 2015",
+     "It flies past Pluto and Charon."
+    ],
+    [
+     "1 January 2019",
+     "It visits Arrokoth, the most distant world explored up close."
+    ],
+    [
+     "2026",
+     "It is about 66 AU from the Sun and still sending data."
+    ]
+   ],
+   "matters": [
+    "New Horizons gave humans the first close look at Pluto and showed it to be a geologically active world. It is the only spacecraft to have explored the Kuiper Belt up close.",
+    "It is one of three working spacecraft beyond the orbit of Neptune, with the two Voyagers, and it is on its way into interstellar space."
+   ],
+   "scale": "Nyngan is 260 km from the Sun, which is 66.1 AU. New Horizons, at 66.2 AU, would be 260.6 km out on the Drive, within a few hundred metres of the board.",
+   "real": "About 9.9 billion km from the Sun on 28 November 2026 (NASA/JPL Horizons).",
+   "boards_note": "Proposed board: Nyngan (260 km). The Peak Hill, Walgett and Moree boards are in the same part of the Kuiper Belt.",
+   "flagship": [
+    "nyngan"
+   ]
+  }
+ },
+ "boards": [
+  {
+   "slug": "saturn-deringulla-bridge",
+   "object": "saturn",
+   "name": "Deringulla Bridge",
+   "home_label": "Deringulla Bridge",
+   "label": "Deringulla Bridge, Binnaway road",
+   "note": "Beside the Binnaway road, close to the edge of the path of totality, so the total phase is short.",
+   "maps": "Deringulla Bridge NSW",
+   "lat": -31.388,
+   "lon": 149.3281,
+   "status": "existing",
+   "leg": "east",
+   "km": 41,
+   "au": 10.4,
+   "shows": "Saturn",
+   "eclipse_text": "Total 1m09s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "saturn-binnaway-road",
+     "Open the Saturn card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "coolah",
+   "object": "uranus",
+   "name": "Coolah",
+   "home_label": "Coolah",
+   "label": "Coolah",
+   "note": "",
+   "maps": "Coolah NSW",
+   "lat": -31.8230012,
+   "lon": 149.7205444,
+   "status": "existing",
+   "leg": "east",
+   "km": 114,
+   "au": 28.8,
+   "shows": "Uranus",
+   "eclipse_text": "Total 2m08s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "uranus-coolah",
+     "Open the Uranus card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "dunedoo",
+   "object": "neptune",
+   "name": "Dunedoo",
+   "home_label": "Dunedoo",
+   "label": "Dunedoo",
+   "note": "",
+   "maps": "Dunedoo NSW",
+   "lat": -32.0167,
+   "lon": 149.4,
+   "status": "existing",
+   "leg": "east",
+   "km": 149,
+   "au": 37.8,
+   "shows": "Neptune",
+   "eclipse_text": "Total 3m30s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "neptune-dunedoo",
+     "Open the Neptune card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "birriwa",
+   "object": "pluto",
+   "name": "Birriwa",
+   "home_label": "Birriwa",
+   "label": "Birriwa",
+   "note": "",
+   "maps": "Birriwa NSW",
+   "lat": -32.1165,
+   "lon": 149.4662,
+   "status": "existing",
+   "leg": "east",
+   "km": 161,
+   "au": 40.8,
+   "shows": "Pluto",
+   "eclipse_text": "Total 3m35s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "pluto-birriwa-gulgong",
+     "Open the Pluto card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "gulgong",
+   "object": "neptune",
+   "name": "Gulgong",
+   "home_label": "Gulgong",
+   "label": "Gulgong",
+   "note": "",
+   "maps": "Gulgong NSW",
+   "lat": -32.3624999,
+   "lon": 149.5335213,
+   "status": "existing",
+   "leg": "east",
+   "km": 194,
+   "au": 49.2,
+   "shows": "Neptune",
+   "eclipse_text": "Total 3m48s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "neptune-gulgong",
+     "Open the Neptune card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "ulan",
+   "object": "uranus",
+   "name": "Ulan",
+   "home_label": "Ulan",
+   "label": "Ulan",
+   "note": "",
+   "maps": "Ulan NSW",
+   "lat": -32.2805371,
+   "lon": 149.7426544,
+   "status": "existing",
+   "leg": "east",
+   "km": 221,
+   "au": 56.1,
+   "shows": "Uranus",
+   "eclipse_text": "Total 3m29s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "uranus-ulan",
+     "Open the Uranus card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "mudgee",
+   "object": "kuiper",
+   "name": "Mudgee",
+   "home_label": "Mudgee",
+   "label": "Mudgee",
+   "note": "",
+   "maps": "Mudgee NSW",
+   "lat": -32.5981,
+   "lon": 149.5886,
+   "status": "new",
+   "leg": "east",
+   "km": 223,
+   "au": 56.5,
+   "shows": "Kuiper Belt (outer edge)",
+   "eclipse_text": "Total 3m54s",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "lithgow",
+   "object": "termination-shock",
+   "name": "Lithgow",
+   "home_label": "Lithgow",
+   "label": "Lithgow",
+   "note": "",
+   "maps": "Lithgow NSW",
+   "lat": -33.4815,
+   "lon": 150.1565,
+   "status": "new",
+   "leg": "east",
+   "km": 349,
+   "au": 88.5,
+   "shows": "Termination shock",
+   "eclipse_text": "Total 3m40s",
+   "page": "termination-shock",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "katoomba",
+   "object": "heliosheath",
+   "name": "Katoomba",
+   "home_label": "Katoomba",
+   "label": "Katoomba",
+   "note": "",
+   "maps": "Katoomba NSW",
+   "lat": -33.714,
+   "lon": 150.3116,
+   "status": "new",
+   "leg": "east",
+   "km": 393,
+   "au": 99.9,
+   "shows": "Heliosheath",
+   "eclipse_text": "Total 3m29s",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "penrith",
+   "object": "heliosheath",
+   "name": "Penrith",
+   "home_label": "Penrith",
+   "label": "Penrith",
+   "note": "",
+   "maps": "Penrith NSW",
+   "lat": -33.751,
+   "lon": 150.694,
+   "status": "new",
+   "leg": "east",
+   "km": 441,
+   "au": 112.0,
+   "shows": "Heliosheath",
+   "eclipse_text": "Total 3m45s",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "western-sydney-airport",
+   "object": "heliopause",
+   "name": "Western Sydney Airport",
+   "home_label": "Western Sydney Airport",
+   "label": "Western Sydney Airport",
+   "note": "An airport board welcomes arriving visitors, who can start at the heliopause and travel inward.",
+   "maps": "Western Sydney Airport NSW",
+   "lat": -33.8815,
+   "lon": 150.7325,
+   "status": "new",
+   "leg": "east",
+   "km": 464,
+   "au": 117.8,
+   "shows": "HELIOPAUSE (468 to 480 km)",
+   "eclipse_text": "Total 3m39s",
+   "page": "heliopause",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "saturn-camkeena-rest-area",
+   "object": "saturn",
+   "name": "Camkeena Rest Area",
+   "home_label": "Camkeena Rest Area",
+   "label": "Camkeena Rest Area, Newell Highway south",
+   "note": "On the Newell Highway south of Coonabarabran, inside the path of totality but close to its edge.",
+   "maps": "Camkeena Rest Area NSW",
+   "lat": -31.3692,
+   "lon": 149.2771,
+   "status": "existing",
+   "leg": "south",
+   "km": 40,
+   "au": 10.2,
+   "shows": "Saturn",
+   "eclipse_text": "Total 1m22s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "saturn-newell-south",
+     "Open the Saturn card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "tooraweenah",
+   "object": "uranus",
+   "name": "Tooraweenah",
+   "home_label": "Tooraweenah",
+   "label": "Tooraweenah",
+   "note": "",
+   "maps": "Tooraweenah NSW",
+   "lat": -31.4403083,
+   "lon": 148.9093839,
+   "status": "existing",
+   "leg": "south",
+   "km": 86,
+   "au": 21.8,
+   "shows": "Uranus",
+   "eclipse_text": "Total 3m05s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "uranus-tooraweenah",
+     "Open the Uranus card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "gilgandra",
+   "object": "neptune",
+   "name": "Gilgandra",
+   "home_label": "Gilgandra",
+   "label": "Gilgandra",
+   "note": "",
+   "maps": "Gilgandra NSW",
+   "lat": -31.7104,
+   "lon": 148.662,
+   "status": "existing",
+   "leg": "south",
+   "km": 122,
+   "au": 31.1,
+   "shows": "Neptune",
+   "eclipse_text": "Total 3m52s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "neptune-gilgandra",
+     "Open the Neptune card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "dubbo",
+   "object": "pluto",
+   "name": "Dubbo",
+   "home_label": "Dubbo",
+   "label": "Dubbo",
+   "note": "",
+   "maps": "Dubbo NSW",
+   "lat": -32.2479,
+   "lon": 148.6027,
+   "status": "existing",
+   "leg": "south",
+   "km": 188,
+   "au": 47.7,
+   "shows": "Pluto and the Kuiper Belt",
+   "eclipse_text": "Total 3m50s",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "pluto-dubbo",
+     "Open the Pluto card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "peak-hill",
+   "object": "nh-region",
+   "name": "Peak Hill",
+   "home_label": "Peak Hill",
+   "label": "Peak Hill",
+   "note": "",
+   "maps": "Peak Hill NSW",
+   "lat": -32.726,
+   "lon": 148.187,
+   "status": "new",
+   "leg": "south",
+   "km": 259,
+   "au": 65.8,
+   "shows": "Kuiper Belt, New Horizons region",
+   "eclipse_text": "Total 1m17s",
+   "page": "new-horizons",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "parkes-the-dish",
+   "object": "sedna",
+   "name": "Parkes (the Dish)",
+   "home_label": "Parkes (the Dish)",
+   "label": "Parkes (the Dish)",
+   "note": "CSIRO Parkes Observatory, the Dish.",
+   "maps": "Parkes (the Dish) NSW",
+   "lat": -33.1357,
+   "lon": 148.1764,
+   "status": "new",
+   "leg": "south",
+   "km": 308,
+   "au": 78.2,
+   "shows": "Sedna (closest approach)",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "forbes",
+   "object": "termination-shock",
+   "name": "Forbes",
+   "home_label": "Forbes",
+   "label": "Forbes",
+   "note": "",
+   "maps": "Forbes NSW",
+   "lat": -33.385,
+   "lon": 148.01,
+   "status": "new",
+   "leg": "south",
+   "km": 341,
+   "au": 86.7,
+   "shows": "Termination shock",
+   "eclipse_text": "Partial",
+   "page": "termination-shock",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "west-wyalong",
+   "object": "heliosheath",
+   "name": "West Wyalong",
+   "home_label": "West Wyalong",
+   "label": "West Wyalong",
+   "note": "",
+   "maps": "West Wyalong NSW",
+   "lat": -33.926,
+   "lon": 147.242,
+   "status": "new",
+   "leg": "south",
+   "km": 442,
+   "au": 112.3,
+   "shows": "Heliosheath",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "wee-waa",
+   "object": "uranus",
+   "name": "Wee Waa",
+   "home_label": "Wee Waa",
+   "label": "Wee Waa",
+   "note": "",
+   "maps": "Wee Waa NSW",
+   "lat": -30.2242076,
+   "lon": 149.4401917,
+   "status": "existing",
+   "leg": "north",
+   "km": 188,
+   "au": 47.6,
+   "shows": "Uranus",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "uranus-wee-waa",
+     "Open the Uranus card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "bellata",
+   "object": "neptune",
+   "name": "Bellata",
+   "home_label": "Bellata",
+   "label": "Bellata, on the Newell Highway",
+   "note": "",
+   "maps": "Bellata NSW",
+   "lat": -29.9157,
+   "lon": 149.7913,
+   "status": "existing",
+   "leg": "north",
+   "km": 194,
+   "au": 49.2,
+   "shows": "Neptune and Pluto",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "neptune-bellata",
+     "Open the Neptune card in the app"
+    ],
+    [
+     "pluto-bellata",
+     "Open the Pluto card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "moree",
+   "object": "makemake",
+   "name": "Moree",
+   "home_label": "Moree",
+   "label": "Moree",
+   "note": "",
+   "maps": "Moree NSW",
+   "lat": -29.4617,
+   "lon": 149.8407,
+   "status": "new",
+   "leg": "north",
+   "km": 247,
+   "au": 62.8,
+   "shows": "Beyond Makemake, towards New Horizons",
+   "eclipse_text": "Partial",
+   "page": "new-horizons",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "goondiwindi-qld",
+   "object": "termination-shock",
+   "name": "Goondiwindi (QLD)",
+   "home_label": "Goondiwindi (QLD)",
+   "label": "Goondiwindi (QLD)",
+   "note": "",
+   "maps": "Goondiwindi (QLD) NSW",
+   "lat": -28.5467,
+   "lon": 150.3079,
+   "status": "new",
+   "leg": "north",
+   "km": 371,
+   "au": 94.3,
+   "shows": "Termination shock (outer edge)",
+   "eclipse_text": "Partial",
+   "page": "termination-shock",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "bugaldie",
+   "object": "saturn",
+   "name": "Bugaldie",
+   "home_label": "Bugaldie",
+   "label": "Bugaldie",
+   "note": "",
+   "maps": "Bugaldie NSW",
+   "lat": -31.1202,
+   "lon": 149.1091,
+   "status": "new",
+   "leg": "west",
+   "km": 53,
+   "au": 13.4,
+   "shows": "Saturn",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "baradine",
+   "object": "uranus",
+   "name": "Baradine",
+   "home_label": "Baradine",
+   "label": "Baradine",
+   "note": "",
+   "maps": "Baradine NSW",
+   "lat": -30.9477,
+   "lon": 149.0677,
+   "status": "new",
+   "leg": "west",
+   "km": 73,
+   "au": 18.5,
+   "shows": "Uranus",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "nebea",
+   "object": "neptune",
+   "name": "Nebea",
+   "home_label": "Nebea",
+   "label": "Nebea",
+   "note": "",
+   "maps": "Nebea NSW",
+   "lat": -30.896,
+   "lon": 148.5698,
+   "status": "new",
+   "leg": "west",
+   "km": 124,
+   "au": 31.5,
+   "shows": "Neptune",
+   "eclipse_text": "Total 1m55s",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "coonamble",
+   "object": "pluto",
+   "name": "Coonamble",
+   "home_label": "Coonamble",
+   "label": "Coonamble",
+   "note": "",
+   "maps": "Coonamble NSW",
+   "lat": -30.9547,
+   "lon": 148.388,
+   "status": "new",
+   "leg": "west",
+   "km": 144,
+   "au": 36.5,
+   "shows": "Pluto, today",
+   "eclipse_text": "Total 2m51s",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "walgett",
+   "object": "nh-region",
+   "name": "Walgett",
+   "home_label": "Walgett",
+   "label": "Walgett",
+   "note": "",
+   "maps": "Walgett NSW",
+   "lat": -30.0218,
+   "lon": 148.1159,
+   "status": "new",
+   "leg": "west",
+   "km": 259,
+   "au": 65.8,
+   "shows": "Kuiper Belt, New Horizons region",
+   "eclipse_text": "Partial",
+   "page": "new-horizons",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "lightning-ridge",
+   "object": "termination-shock",
+   "name": "Lightning Ridge",
+   "home_label": "Lightning Ridge",
+   "label": "Lightning Ridge",
+   "note": "A spur from Walgett.",
+   "maps": "Lightning Ridge NSW",
+   "lat": -29.4285,
+   "lon": 147.9779,
+   "status": "new",
+   "leg": "west",
+   "km": 337,
+   "au": 85.6,
+   "shows": "Termination shock (Voyager 2)",
+   "eclipse_text": "Partial",
+   "page": "termination-shock",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "brewarrina",
+   "object": "heliosheath",
+   "name": "Brewarrina",
+   "home_label": "Brewarrina",
+   "label": "Brewarrina",
+   "note": "",
+   "maps": "Brewarrina NSW",
+   "lat": -29.9589,
+   "lon": 146.8606,
+   "status": "new",
+   "leg": "west",
+   "km": 392,
+   "au": 99.5,
+   "shows": "Heliosheath",
+   "eclipse_text": "Total 3m28s",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "bourke",
+   "object": "heliopause",
+   "name": "Bourke",
+   "home_label": "Bourke",
+   "label": "Bourke",
+   "note": "",
+   "maps": "Bourke NSW",
+   "lat": -30.0904,
+   "lon": 145.9374,
+   "status": "new",
+   "leg": "west",
+   "km": 490,
+   "au": 124.4,
+   "shows": "HELIOPAUSE and beyond",
+   "eclipse_text": "Total 4m05s",
+   "page": "heliopause",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "nyngan",
+   "object": "scattered",
+   "name": "Nyngan",
+   "home_label": "Nyngan",
+   "label": "Nyngan",
+   "note": "New Horizons is at this distance today, 66.2 AU.",
+   "maps": "Nyngan NSW",
+   "lat": -31.5611,
+   "lon": 147.1917,
+   "status": "new",
+   "leg": "farwest",
+   "km": 260,
+   "au": 66.1,
+   "shows": "Beyond the Kuiper Belt (scattered disc): where",
+   "eclipse_text": "Total 3m14s",
+   "page": "new-horizons",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "cobar",
+   "object": "heliosheath",
+   "name": "Cobar",
+   "home_label": "Cobar",
+   "label": "Cobar",
+   "note": "",
+   "maps": "Cobar NSW",
+   "lat": -31.4983,
+   "lon": 145.8344,
+   "status": "new",
+   "leg": "farwest",
+   "km": 392,
+   "au": 99.6,
+   "shows": "Heliosheath",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "wilcannia",
+   "object": "interstellar-space",
+   "name": "Wilcannia",
+   "home_label": "Wilcannia",
+   "label": "Wilcannia",
+   "note": "Voyager 1 is about 26 km further along the Drive.",
+   "maps": "Wilcannia NSW",
+   "lat": -31.5611,
+   "lon": 143.375,
+   "status": "new",
+   "leg": "farwest",
+   "km": 653,
+   "au": 165.9,
+   "shows": "Interstellar space, near Voyager 1",
+   "eclipse_text": "Partial",
+   "page": "interstellar-space",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "saturn-oxley-newell-rest-area",
+   "object": "saturn",
+   "name": "Oxley and Newell Highway rest area",
+   "home_label": "Oxley and Newell Highway rest area",
+   "label": "Oxley and Newell Highway rest area, east of Coonabarabran",
+   "note": "Just east of Coonabarabran, outside the northern edge of the path of totality.",
+   "maps": "Oxley and Newell Highway rest area NSW",
+   "lat": -31.2482,
+   "lon": 149.30817,
+   "status": "existing",
+   "leg": "newengland",
+   "km": 34,
+   "au": 8.6,
+   "shows": "Saturn",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "saturn-newell-north",
+     "Open the Saturn card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "nombi",
+   "object": "uranus",
+   "name": "Nombi",
+   "home_label": "Nombi",
+   "label": "Nombi",
+   "note": "",
+   "maps": "Nombi NSW",
+   "lat": -31.1818,
+   "lon": 149.7512,
+   "status": "existing",
+   "leg": "newengland",
+   "km": 80,
+   "au": 20.3,
+   "shows": "Uranus",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "uranus-nombi",
+     "Open the Uranus card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "gunnedah",
+   "object": "neptune",
+   "name": "Gunnedah",
+   "home_label": "Gunnedah",
+   "label": "Gunnedah",
+   "note": "",
+   "maps": "Gunnedah NSW",
+   "lat": -31.0237593,
+   "lon": 150.2036527,
+   "status": "existing",
+   "leg": "newengland",
+   "km": 135,
+   "au": 34.4,
+   "shows": "Neptune",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "neptune-gunnedah",
+     "Open the Neptune card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "tamworth-westdale",
+   "object": "pluto",
+   "name": "Tamworth (Westdale)",
+   "home_label": "Tamworth (Westdale)",
+   "label": "Tamworth (Westdale)",
+   "note": "",
+   "maps": "Tamworth (Westdale) NSW",
+   "lat": -31.0942752,
+   "lon": 150.8797628,
+   "status": "existing",
+   "leg": "newengland",
+   "km": 215,
+   "au": 54.6,
+   "shows": "Pluto",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "pluto-tamworth-westdale",
+     "Open the Pluto card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "uralla",
+   "object": "sedna",
+   "name": "Uralla",
+   "home_label": "Uralla",
+   "label": "Uralla",
+   "note": "",
+   "maps": "Uralla NSW",
+   "lat": -30.6425,
+   "lon": 151.5017,
+   "status": "new",
+   "leg": "newengland",
+   "km": 310,
+   "au": 78.6,
+   "shows": "Sedna zone (closest approach 76 AU)",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "walcha",
+   "object": "sedna",
+   "name": "Walcha",
+   "home_label": "Walcha",
+   "label": "Walcha",
+   "note": "A spur from Uralla.",
+   "maps": "Walcha NSW",
+   "lat": -30.9867,
+   "lon": 151.59,
+   "status": "new",
+   "leg": "newengland",
+   "km": 311,
+   "au": 79.1,
+   "shows": "Sedna zone",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "armidale",
+   "object": "termination-shock",
+   "name": "Armidale",
+   "home_label": "Armidale",
+   "label": "Armidale",
+   "note": "Voyager 2 crossed the termination shock at 84 AU.",
+   "maps": "Armidale NSW",
+   "lat": -30.5144881,
+   "lon": 151.6656564,
+   "status": "new",
+   "leg": "newengland",
+   "km": 333,
+   "au": 84.5,
+   "shows": "Termination shock (Voyager 2, 84 AU)",
+   "eclipse_text": "Partial",
+   "page": "termination-shock",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "glen-innes",
+   "object": "heliosheath",
+   "name": "Glen Innes",
+   "home_label": "Glen Innes",
+   "label": "Glen Innes",
+   "note": "",
+   "maps": "Glen Innes NSW",
+   "lat": -29.7379146,
+   "lon": 151.7356326,
+   "status": "new",
+   "leg": "newengland",
+   "km": 429,
+   "au": 109.0,
+   "shows": "Heliosheath",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "port-macquarie-observatory",
+   "object": "heliopause",
+   "name": "Port Macquarie Observatory",
+   "home_label": "Port Macquarie Observatory",
+   "label": "Port Macquarie Observatory",
+   "note": "A spur from Walcha.",
+   "maps": "Port Macquarie Observatory NSW",
+   "lat": -31.4327,
+   "lon": 152.9157,
+   "status": "new",
+   "leg": "newengland",
+   "km": 495,
+   "au": 125.7,
+   "shows": "HELIOPAUSE and beyond",
+   "eclipse_text": "Partial",
+   "page": "heliopause",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "merriwa",
+   "object": "pluto",
+   "name": "Merriwa",
+   "home_label": "Merriwa",
+   "label": "Merriwa",
+   "note": "",
+   "maps": "Merriwa NSW",
+   "lat": -32.1397152,
+   "lon": 150.3552042,
+   "status": "existing",
+   "leg": "hunter",
+   "km": 271,
+   "au": 68.8,
+   "shows": "Pluto",
+   "eclipse_text": "Edge of the path, a short partial or very short total",
+   "page": null,
+   "photo": null,
+   "live_links": [
+    [
+     "pluto-merriwa",
+     "Open the Pluto card in the app"
+    ]
+   ]
+  },
+  {
+   "slug": "denman",
+   "object": "approach",
+   "name": "Denman",
+   "home_label": "Denman",
+   "label": "Denman",
+   "note": "",
+   "maps": "Denman NSW",
+   "lat": -32.3895052,
+   "lon": 150.6880596,
+   "status": "new",
+   "leg": "hunter",
+   "km": 322,
+   "au": 81.8,
+   "shows": "Approach to the termination shock",
+   "eclipse_text": "Edge of the path, a short partial or very short total",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "jerrys-plains",
+   "object": "termination-shock",
+   "name": "Jerrys Plains",
+   "home_label": "Jerrys Plains",
+   "label": "Jerrys Plains",
+   "note": "Between the two Voyager crossings of the termination shock.",
+   "maps": "Jerrys Plains NSW",
+   "lat": -32.4920922,
+   "lon": 150.9046731,
+   "status": "new",
+   "leg": "hunter",
+   "km": 351,
+   "au": 89.2,
+   "shows": "Termination shock",
+   "eclipse_text": "Partial",
+   "page": "termination-shock",
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "singleton",
+   "object": "heliosheath",
+   "name": "Singleton",
+   "home_label": "Singleton",
+   "label": "Singleton",
+   "note": "",
+   "maps": "Singleton NSW",
+   "lat": -32.602355,
+   "lon": 151.1132887,
+   "status": "new",
+   "leg": "hunter",
+   "km": 399,
+   "au": 101.2,
+   "shows": "Heliosheath",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "cessnock",
+   "object": "heliosheath",
+   "name": "Cessnock",
+   "home_label": "Cessnock",
+   "label": "Cessnock",
+   "note": "",
+   "maps": "Cessnock NSW",
+   "lat": -32.8316667,
+   "lon": 151.3511111,
+   "status": "new",
+   "leg": "hunter",
+   "km": 453,
+   "au": 115.2,
+   "shows": "Heliosheath",
+   "eclipse_text": "Partial",
+   "page": null,
+   "photo": null,
+   "live_links": []
+  },
+  {
+   "slug": "newcastle-airport",
+   "object": "heliopause",
+   "name": "Newcastle Airport",
+   "home_label": "Newcastle Airport",
+   "label": "Newcastle Airport",
+   "note": "An airport board welcomes arriving visitors, who can start at the heliopause and travel inward.",
+   "maps": "Newcastle Airport NSW",
+   "lat": -32.795,
+   "lon": 151.8342,
+   "status": "new",
+   "leg": "hunter",
+   "km": 516,
+   "au": 131.0,
+   "shows": "HELIOPAUSE and beyond",
+   "eclipse_text": "Partial",
+   "page": "heliopause",
+   "photo": null,
+   "live_links": []
+  }
+ ],
+ "credits": {
+  "tshock": [
+   "Voyager spacecraft and the heliosphere (chart, 2018)",
+   "NASA/JPL-Caltech",
+   "https://commons.wikimedia.org/wiki/File:PIA22835-VoyagerProgram%26Heliosphere-Chart-20181210.png"
+  ],
+  "voyager-probe": [
+   "Voyager probe (artist concept)",
+   "NASA/JPL-Caltech",
+   "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Voyager_Probe_Speeds_Through_Space_(Artist%E2%80%99s_Concept)_(PIA26353).jpg"
+  ],
+  "heliopause": [
+   "Voyager and the heliosphere on a log scale (artist concept)",
+   "NASA/JPL-Caltech",
+   "https://commons.wikimedia.org/wiki/File:PIA17046_-_Voyager_Goes_Interstellar_(Artist_Concept).tif"
+  ],
+  "interstellar": [
+   "Voyager 1 entering interstellar space (artist concept)",
+   "NASA/JPL-Caltech",
+   "https://commons.wikimedia.org/wiki/File:Artist_concept_of_Voyager_1_entering_interstellar_space_(PIA17462).jpg"
+  ],
+  "pluto-hero": [
+   "Pluto, seen by New Horizons",
+   "NASA/JHUAPL/SwRI",
+   "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+  ]
+ }
+}
