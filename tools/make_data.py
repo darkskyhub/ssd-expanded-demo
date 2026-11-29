@@ -83,6 +83,9 @@ for r in rows:
     boards.append(b)
 # order within each leg by km
 LEGORDER=['east','south','north','west','farwest','newengland','hunter']
+PH={'gunnedah':'neptune-gunnedah','dubbo':'pluto-dubbo','saturn-oxley-newell-rest-area':'saturn-newell-north'}
+for b in boards:
+    if b['slug'] in PH: b['photo_live']='objects/photos/%s.svg'%PH[b['slug']]
 boards.sort(key=lambda b:(LEGORDER.index(b['leg']),b['km']))
 cred={}
 for k in KNOW:

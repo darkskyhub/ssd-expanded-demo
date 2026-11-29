@@ -194,7 +194,10 @@ def card_for(b,objs):
     if b['page']: links.append(f'<a class="{BTN_PRI}" href="{BASE}{b["page"]}/">Read the full card{ARROW_R}</a>')
     links.append(f'<button type="button" class="{BTN_OUT}" data-show="{b["slug"]}">Show on map</button>')
     body+=f'<div class="mt-4 flex flex-wrap gap-2">{"".join(links)}</div>'
-    photo=f'<figure class="mt-4 overflow-hidden rounded-xl"><img src="{BASE}photos/{b["slug"]}.jpg" alt="The board at {esc(b["label"])}" loading="lazy" class="img-frame w-full object-cover" onerror="this.parentNode.remove()"/></figure>'
+    # a photo dropped at photos/<slug>.jpg is shown first; otherwise the photo from the current app (if published); otherwise nothing
+    live=(LIVE+b['photo_live']) if b.get('photo_live') else None
+    onerr=(f"this.onerror=function(){{this.parentNode.remove()}};this.src='{live}'") if live else "this.parentNode.remove()"
+    photo=f'<figure class="mt-4 overflow-hidden rounded-xl"><img src="{BASE}photos/{b["slug"]}.jpg" alt="The board at {esc(b["label"])}" loading="lazy" class="img-frame w-full object-cover" onerror="{onerr}"/></figure>'
     sub=f'{b["km"]} km \u00b7 {esc(z.get("short") or title) if not planet else ob.title()}'
     return f'''<li class="bcard" id="{b['slug']}" data-leg="{b['leg']}" data-km="{b['km']}"><details><summary class="bsum">{img}<span class="min-w-0 flex-1"><span class="block text-base text-foreground">{esc(b['name'])}</span><span class="block text-xs text-muted-foreground">{sub} \u00b7 {esc(LEGN[b['leg']])}</span><span class="mt-1 block">{tag}</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bchev size-4 text-muted-foreground" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><div class="bbody">{body}{photo}</div></details></li>'''
 

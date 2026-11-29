@@ -769,7 +769,8 @@
      "pluto-dubbo",
      "Open the Pluto card in the app"
     ]
-   ]
+   ],
+   "photo_live": "objects/photos/pluto-dubbo.svg"
   },
   {
    "slug": "peak-hill",
@@ -1188,7 +1189,8 @@
      "saturn-newell-north",
      "Open the Saturn card in the app"
     ]
-   ]
+   ],
+   "photo_live": "objects/photos/saturn-newell-north.svg"
   },
   {
    "slug": "nombi",
@@ -1238,7 +1240,8 @@
      "neptune-gunnedah",
      "Open the Neptune card in the app"
     ]
-   ]
+   ],
+   "photo_live": "objects/photos/neptune-gunnedah.svg"
   },
   {
    "slug": "tamworth-westdale",
